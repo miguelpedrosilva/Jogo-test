@@ -1,1 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6747e8">
+  <title>Mundo da Aventura 2D</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#inicio"><span class="brand-icon">✦</span> Mundo da <b>Aventura</b></a>
+  <nav><a href="#como-jogar">Como funciona</a><a href="#jogos">Jogos</a><a href="#personagem">Personagem</a></nav>
+  <div class="user-level"><span id="miniAvatar">🧑</span><b id="headerLevel">Nível 1</b></div>
+</header>
 
+<main>
+  <section class="hero section" id="inicio">
+    <div class="hero-copy">
+      <span class="tag">🎮 UM UNIVERSO 100% 2D</span>
+      <h1>Aprender é uma<br><span>grande aventura!</span></h1>
+      <p>Explore mundos coloridos, vença desafios originais, descubra coisas novas e ganhe XP. Aqui, cada fase é uma nova oportunidade de aprender brincando!</p>
+      <a class="button primary" href="#jogos">Escolher um jogo <span>➜</span></a>
+      <div class="hero-points"><span>⭐ Jogos originais</span><span>🧠 Aprendizado</span><span>🏆 Níveis e XP</span></div>
+    </div>
+    <div class="hero-scene" aria-label="Mundo de aventura em desenho 2D">
+      <div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div>
+      <div class="hill hill-back"></div><div class="hill hill-front"></div>
+      <div class="tree t1">🌳</div><div class="tree t2">🌲</div>
+      <div class="hero-kid" id="heroAvatar">🧑</div><div class="sign">VAMOS<br>JOGAR!</div>
+      <span class="spark s1">✦</span><span class="spark s2">★</span>
+      <div class="scene-label">Seu mundo começa aqui!</div>
+    </div>
+  </section>
+
+  <section class="section" id="como-jogar">
+    <div class="section-title"><span class="tag">SUA JORNADA</span><h2>Como funciona?</h2><p>É só escolher uma aventura e começar a jogar.</p></div>
+    <div class="steps">
+      <article><span class="step-icon">🕹️</span><b>1. Escolha</b><p>Selecione um jogo 2D feito para esta aventura.</p></article>
+      <article><span class="step-icon">🧩</span><b>2. Descubra</b><p>Resolva desafios, pule obstáculos e use sua criatividade.</p></article>
+      <article><span class="step-icon">⭐</span><b>3. Ganhe XP</b><p>Complete uma missão para receber experiência.</p></article>
+      <article><span class="step-icon">🎨</span><b>4. Personalize</b><p>Escolha o visual do seu personagem.</p></article>
+    </div>
+  </section>
+
+  <section class="section progress-section">
+    <div class="progress-card">
+      <div class="progress-content"><span class="tag light">SEU PROGRESSO</span><h2>Continue evoluindo!</h2>
+        <div class="progress-line"><span class="level-pill" id="levelBadge">NÍVEL 1</span><b id="xpText">0 / 50 XP</b></div>
+        <div class="bar"><div id="xpFill"></div></div><small id="xpNext">Faltam 50 XP para o próximo nível.</small>
+      </div><div class="trophy">🏆</div>
+    </div>
+  </section>
+
+  <section class="section" id="jogos">
+    <div class="section-title"><span class="tag">ARCADE EDUCATIVO</span><h2>Escolha sua missão!</h2><p>Três aventuras 2D originais para começar. Cada uma tem seus próprios desafios.</p></div>
+    <div class="games">
+      <article class="game-card">
+        <div class="game-picture sky"><div class="cloud-art">☁️</div><div class="platform-art"></div><div class="pixel-hero">🧑</div><div class="coin-art">⭐</div></div>
+        <div class="game-info"><div class="game-label"><span>🏝️ PLATAFORMA 2D</span><b>+30 XP</b></div><h3>Pula-Pula nas Nuvens</h3><p>Pule pelas plataformas, pegue estrelas e chegue ao portal mágico.</p><button class="button primary launch" data-game="jump">Jogar agora ➜</button></div>
+      </article>
+      <article class="game-card">
+        <div class="game-picture forest"><div class="forest-sun">☀️</div><div class="forest-character">🐸</div><div class="forest-obstacle">🍄</div><div class="forest-leaf">🍃</div></div>
+        <div class="game-info"><div class="game-label"><span>🌳 AVENTURA 2D</span><b>+30 XP</b></div><h3>Corrida do Bosque</h3><p>Ajude o sapinho a desviar dos troncos e encontrar o caminho.</p><button class="button primary launch" data-game="run">Jogar agora ➜</button></div>
+      </article>
+      <article class="game-card">
+        <div class="game-picture candy"><div class="candy-star">⭐</div><div class="candy-basket">🧺</div><div class="candy-fruit">🍓 🍊 🍇</div></div>
+        <div class="game-info"><div class="game-label"><span>🎯 DESAFIO 2D</span><b>+30 XP</b></div><h3>Jardim das Cores</h3><p>Encontre os objetos da cor pedida e complete a missão.</p><button class="button primary launch" data-game="colors">Jogar agora ➜</button></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="personagem">
+    <div class="avatar-box">
+      <div class="avatar-stage"><span class="tag">SEU HERÓI</span><div id="avatarPreview">🧑</div><b>Aventureiro(a)</b><span class="level-pill" id="avatarLevel">NÍVEL 1</span></div>
+      <div class="avatar-tools"><span class="tag">OFICINA DE PERSONAGEM</span><h2>Crie seu próprio herói!</h2><p>Escolha um visual e salve seu personagem neste dispositivo.</p>
+        <div class="custom-fields">
+          <label>Personagem<select id="hair"><option value="🧑">Aventureiro</option><option value="👩">Aventureira</option><option value="👨‍🦱">Cabelo cacheado</option><option value="🧑‍🦰">Cabelo ruivo</option><option value="👨‍🦳">Cabelo claro</option></select></label>
+          <label>Roupa<select id="clothes"><option value="👕">Camiseta</option><option value="🦸">Fantasia de herói</option><option value="🥋">Uniforme de treino</option><option value="👔">Roupa elegante</option></select></label>
+          <label>Acessório<select id="accessory"><option value="⭐">Estrela</option><option value="👑">Coroa</option><option value="🕶️">Óculos</option><option value="🎧">Fone</option><option value="">Nenhum</option></select></label>
+          <label>Cor favorita<select id="color"><option value="#8d72ff">Roxo</option><option value="#ff8db5">Rosa</option><option value="#39b9a1">Verde</option><option value="#ffb84d">Laranja</option><option value="#4c9de8">Azul</option></select></label>
+        </div>
+        <button class="button primary" id="saveAvatar">Salvar personagem ✓</button><span id="saveMessage" aria-live="polite"></span>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><b>✦ Mundo da Aventura</b><p>Jogue, descubra e aprenda — uma fase de cada vez!</p><small>Projeto demonstrativo • Progresso salvo neste navegador.</small></footer>
+
+<div class="modal" id="gameModal" aria-hidden="true">
+  <div class="modal-box"><button class="close" id="closeGame" aria-label="Fechar">×</button>
+    <span class="tag" id="gameType">JOGO 2D</span><h2 id="gameTitle">Vamos jogar!</h2><p id="gameHelp"></p>
+    <div class="canvas-wrap"><canvas id="gameCanvas" width="720" height="400"></canvas></div>
+    <div class="game-controls" id="gameControls"></div>
+    <p class="game-status" id="gameStatus" aria-live="polite">Boa aventura!</p>
+    <button class="button primary" id="restartGame">Começar / tentar novamente</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
